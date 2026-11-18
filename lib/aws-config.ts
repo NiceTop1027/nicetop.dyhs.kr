@@ -1,8 +1,8 @@
 import AWS from "aws-sdk"
 
-// 환경 변수 또는 기본값 사용
-const AWS_ACCESS_KEY_ID = process.env.AWS_ACCESS_KEY_ID || "AKIA6JQ44OGI7KIS4NAV"
-const AWS_SECRET_ACCESS_KEY = process.env.AWS_SECRET_ACCESS_KEY || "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"
+// 자격 증명은 환경 변수에서만 읽는다 (코드에 키를 넣지 말 것)
+const AWS_ACCESS_KEY_ID = process.env.AWS_ACCESS_KEY_ID
+const AWS_SECRET_ACCESS_KEY = process.env.AWS_SECRET_ACCESS_KEY
 const AWS_REGION = process.env.AWS_REGION || "ap-northeast-2"
 
 // AWS 설정
